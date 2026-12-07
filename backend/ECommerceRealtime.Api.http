@@ -1,0 +1,11 @@
+@ECommerceRealtime.Api_HostAddress = http://localhost:5008
+
+GET {{ECommerceRealtime.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ECommerceRealtime.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
